@@ -359,3 +359,4 @@ data: {"message_id":"77aa9911-...","citations":[{"file_path":"fastapi/dependenci
   "github_api": { "rate_limit_remaining": 4892, "reset_at": "2026-11-10T07:00:00Z" }
 }
 ```
+

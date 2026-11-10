@@ -175,3 +175,4 @@
   - **Then** `GET /api/v1/reports/{report_id}/export` downloads a cleanly formatted `.md` or `.json` file.
   - **When** I click `Re-analyze` after the 5-minute cooldown
   - **Then** `POST /api/v1/analyses` is called with `force_refresh: true` and runs a fresh pipeline job.
+

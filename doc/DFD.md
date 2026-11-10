@@ -192,3 +192,4 @@ flowchart LR
 | **Validated Report** | `W10` → `D1` | `{ overall_score, code_quality_score, repo_health_score, grade, executive_summary, tech_stack, architecture_mermaid, quality_breakdown, health_breakdown, recommendations }` |
 | **Indexed Code Chunk** | `W11` → `D3` | `{ report_id, file_path, symbol_name, start_line, end_line, content, token_count, tsv }` |
 | **Cited Chat Answer** | `LLM` → `API` → `User` | `{ message_id, answer_markdown, citations: [{ file_path, start_line, end_line, relevance_note }] }` |
+

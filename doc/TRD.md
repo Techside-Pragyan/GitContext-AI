@@ -140,3 +140,4 @@ Computed **100% deterministically** from GitHub telemetry in `repository_health_
 - **Observability:**
   - Structured JSON logs (`structlog` / Python `logging`) carrying `correlation_id`, `job_id`, `repo_full_name`, `stage`, `duration_ms`, and `llm_tokens_used`.
   - `/api/v1/health` exposes DB latency, active worker count, and GitHub remaining rate limit.
+

@@ -199,3 +199,4 @@ $$\text{DimensionFinal} = 0.45 \times \text{StaticSubScore} + 0.55 \times \text{
 ### 3.6 Code Chunker for FTS Q&A (`services/chunker.py`)
 - Splits every fetched text file (`<= 45` files plus extra key README/doc sections) into overlapping chunks of `~60–90` lines (`<= 500` tokens) aligned to top-level functions/classes when AST spans are available.
 - Stores `file_path`, `symbol_name`, `start_line`, `end_line`, `content`, `token_count` in `code_chunks`, where PostgreSQL automatically updates `tsv` (`setweight(to_tsvector('english', file_path || ' ' || coalesce(symbol_name,'')), 'A') || setweight(to_tsvector('english', content), 'B')`).
+

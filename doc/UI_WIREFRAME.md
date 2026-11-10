@@ -227,3 +227,4 @@
 - **Loading / Skeleton States:** SSR pages render immediate shell skeletons; tab switches avoid full page reload.
 - **Error States:** Clear inline hints for malformed URLs, friendly empty state with CTA for private/non-existent repos, and countdown timer when rate limits (`429`) trigger.
 - **Accessibility:** Keyboard `Tab` / `ArrowLeft` / `ArrowRight` support for the 5 report tabs (`role="tablist"`), ARIA labels on circular SVG score gauges, and text descriptions accompanying every color-coded badge.
+

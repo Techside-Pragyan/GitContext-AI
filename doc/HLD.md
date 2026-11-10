@@ -179,3 +179,4 @@ sequenceDiagram
 - `backend-api`: Python FastAPI Uvicorn server (`port 8000`)
 - `backend-worker`: Python async worker process (`python -m app.worker`) sharing codebase & image with `backend-api`
 - `postgres`: PostgreSQL 16 Alpine (`port 5432`, persistent volume)
+

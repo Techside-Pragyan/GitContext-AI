@@ -524,3 +524,4 @@ When `POST /api/v1/analyses` inserts a new job (or worker appends to `job_events
 
 - **Expired Reports:** Keep historical reports for trend history, or purge old `code_chunks` for reports older than `30 days` that haven't been chatted with recently (`DELETE FROM code_chunks WHERE report_id IN (...)`) to reclaim index space while keeping lightweight report summaries intact.
 - **Job Events & Rate Buckets:** Daily background maintenance trims `rate_limit_buckets` older than `2 hours` and `job_events` for terminal jobs older than `14 days`.
+

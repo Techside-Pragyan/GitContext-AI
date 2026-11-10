@@ -84,3 +84,4 @@
 - [ ] **P6-03:** Run `ruff check`, `mypy`, `pytest` (backend) and `tsc --noEmit`, `eslint`, `vitest`, `next build` (frontend) cleanly with zero errors.
 - [ ] **P6-04:** Benchmark cached read latency (`< 300ms` p95) and fresh analysis latency across small, medium, and large real-world GitHub repositories.
 - [ ] **P6-05:** Update root [README.md](../README.md) with architecture overview, local Docker quickstart, and environment configuration instructions.
+

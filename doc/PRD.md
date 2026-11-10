@@ -133,3 +133,4 @@ GitContext-AI compresses hours of manual due diligence into a sub-minute, verifi
 - **Citation Grounding Accuracy:** `100%` of file paths referenced in Quality Recommendations exist in the repository's fetched tree (enforced by backend post-validation).
 - **Cache Hit Ratio:** `>= 40%` on popular repositories via `(repository_id, commit_sha)` deduplication.
 - **Time-to-First-Insight:** `< 5 s` until Stage 1 metadata & initial overview render during live streaming.
+
